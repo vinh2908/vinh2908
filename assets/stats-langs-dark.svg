@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 584 322" width="584" height="322" role="img" aria-label="Tỷ lệ ngôn ngữ theo byte code thực tế của vinh2908">
+  <defs>
+    <clipPath id="langBarClip-dark">
+      <rect x="0" y="0" width="524" height="14" rx="7" />
+    </clipPath>
+  </defs>
+  <style>
+    .sans { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, 'Noto Sans', Arial, sans-serif; }
+    .mono { font-family: 'JetBrains Mono', 'Cascadia Code', Consolas, ui-monospace, monospace; }
+    @keyframes barReveal {
+      0% { transform: scaleX(0.08); opacity: 0.4; }
+      100% { transform: scaleX(1); opacity: 1; }
+    }
+    .barGrow { animation: barReveal 1.3s ease-out both; transform-origin: left center; }
+    
+  @media (prefers-reduced-motion: reduce) {
+    * { animation: none !important; transition: none !important; }
+    .phrase-1 { opacity: 1 !important; transform: translateY(0) !important; }
+    .phrase-2, .phrase-3, .phrase-4 { opacity: 0 !important; }
+  }
+
+  </style>
+  <rect x="2" y="2" width="580" height="318" rx="22" fill="#0b1f18" stroke="#1d4a3a" stroke-width="1.4" />
+  <text x="28" y="38" class="sans" font-size="18.5" font-weight="800" fill="#eef7f3">TỶ LỆ NGÔN NGỮ (THEO BYTE CODE)</text>
+  <text x="28" y="58" class="mono" font-size="11.5" font-weight="600" fill="#73998a">Tổng dung lượng 15 repo công khai: 8.25 MB</text>
+
+  <g transform="translate(28, 82)" clip-path="url(#langBarClip-dark)">
+    <rect x="0" y="0" width="493" height="14" fill="#34d399" />
+<rect x="493" y="0" width="16" height="14" fill="#fbbf24" />
+<rect x="509" y="0" width="9" height="14" fill="#38bdf8" />
+<rect x="518" y="0" width="5" height="14" fill="#a78bfa" />
+<rect x="523" y="0" width="4" height="14" fill="#73998a" />
+
+  </g>
+
+  <g transform="translate(28, 120)">
+      <circle cx="6" cy="9" r="5" fill="#34d399" />
+      <text x="20" y="13" class="sans" font-size="13.5" font-weight="700" fill="#eef7f3">TypeScript</text>
+      <rect x="176" y="4" width="212" height="10" rx="5" fill="#132e24" />
+      <rect x="176" y="4" width="199" height="10" rx="5" fill="#34d399" class="barGrow" style="animation-delay:0.0s" />
+      <text x="524" y="13" text-anchor="end" class="mono" font-size="12" font-weight="700" fill="#9dc2b3">94% · 7.76 MB</text>
+    </g><g transform="translate(28, 154)">
+      <circle cx="6" cy="9" r="5" fill="#fbbf24" />
+      <text x="20" y="13" class="sans" font-size="13.5" font-weight="700" fill="#eef7f3">JavaScript</text>
+      <rect x="176" y="4" width="212" height="10" rx="5" fill="#132e24" />
+      <rect x="176" y="4" width="6" height="10" rx="5" fill="#fbbf24" class="barGrow" style="animation-delay:0.2s" />
+      <text x="524" y="13" text-anchor="end" class="mono" font-size="12" font-weight="700" fill="#9dc2b3">3% · 246.7 KB</text>
+    </g><g transform="translate(28, 188)">
+      <circle cx="6" cy="9" r="5" fill="#38bdf8" />
+      <text x="20" y="13" class="sans" font-size="13.5" font-weight="700" fill="#eef7f3">HTML</text>
+      <rect x="176" y="4" width="212" height="10" rx="5" fill="#132e24" />
+      <rect x="176" y="4" width="6" height="10" rx="5" fill="#38bdf8" class="barGrow" style="animation-delay:0.4s" />
+      <text x="524" y="13" text-anchor="end" class="mono" font-size="12" font-weight="700" fill="#9dc2b3">1.7% · 142.5 KB</text>
+    </g><g transform="translate(28, 222)">
+      <circle cx="6" cy="9" r="5" fill="#a78bfa" />
+      <text x="20" y="13" class="sans" font-size="13.5" font-weight="700" fill="#eef7f3">CSS</text>
+      <rect x="176" y="4" width="212" height="10" rx="5" fill="#132e24" />
+      <rect x="176" y="4" width="6" height="10" rx="5" fill="#a78bfa" class="barGrow" style="animation-delay:0.6s" />
+      <text x="524" y="13" text-anchor="end" class="mono" font-size="12" font-weight="700" fill="#9dc2b3">0.9% · 77.5 KB</text>
+    </g><g transform="translate(28, 256)">
+      <circle cx="6" cy="9" r="5" fill="#73998a" />
+      <text x="20" y="13" class="sans" font-size="13.5" font-weight="700" fill="#eef7f3">Khác (Java/Kotlin...)</text>
+      <rect x="176" y="4" width="212" height="10" rx="5" fill="#132e24" />
+      <rect x="176" y="4" width="6" height="10" rx="5" fill="#73998a" class="barGrow" style="animation-delay:0.8s" />
+      <text x="524" y="13" text-anchor="end" class="mono" font-size="12" font-weight="700" fill="#9dc2b3">0.3% · 24.3 KB</text>
+    </g>
+
+  <text x="28" y="302" class="mono" font-size="11.5" font-weight="600" fill="#73998a">GitHub Actions Daily Cron (08:00 ICT) · Zero-Cost Automation</text>
+</svg>

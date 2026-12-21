@@ -87,13 +87,18 @@
 
 ## Thống Kê GitHub Thực Tế
 
-<div align="center">
+<p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/stats-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="./assets/stats-light.svg" />
-    <img alt="Thống kê GitHub thực tế được cập nhật tự động mỗi ngày bởi GitHub Actions" src="./assets/stats-dark.svg" width="100%" />
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/stats-overview-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/stats-overview-light.svg" />
+    <img alt="Thống kê GitHub thực tế được cập nhật tự động mỗi ngày" src="./assets/stats-overview-dark.svg" width="408" />
   </picture>
-</div>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/stats-langs-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/stats-langs-light.svg" />
+    <img alt="Tỷ lệ ngôn ngữ theo byte code thực tế" src="./assets/stats-langs-dark.svg" width="408" />
+  </picture>
+</p>
 
 <br />
 

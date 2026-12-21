@@ -556,11 +556,54 @@ function renderStackSvg(themeName) {
 </svg>`;
 }
 
-function renderStatsSvg(themeName, stats) {
+function renderStatsOverviewSvg(themeName, stats) {
+  const t = THEMES[themeName];
+  const contribDisplay =
+    stats.totalContributions365 && stats.totalContributions365 > stats.publicContributions365
+      ? `${stats.totalContributions365} (API)`
+      : `${stats.publicContributions365}`;
+
+  return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 584 322" width="584" height="322" role="img" aria-label="Thống kê hoạt động GitHub thực tế của vinh2908">
+  <style>
+    .sans { font-family: ${FONT_SANS}; }
+    .mono { font-family: ${FONT_MONO}; }
+    ${REDUCED_MOTION_CSS}
+  </style>
+  <rect x="2" y="2" width="580" height="318" rx="22" fill="${t.bgInner}" stroke="${t.cardBorder}" stroke-width="1.4" />
+  <text x="28" y="38" class="sans" font-size="18.5" font-weight="800" fill="${t.textPrimary}">THỐNG KÊ GITHUB THỰC TẾ</text>
+  <text x="28" y="58" class="mono" font-size="11.5" font-weight="600" fill="${t.textMuted}">Lấy trực tiếp từ GitHub API · Không thổi phồng số liệu</text>
+  <line x1="28" y1="72" x2="556" y2="72" stroke="${t.cardBorder}" stroke-width="1" opacity="0.7" />
+
+  <g transform="translate(28, 88)">
+    <rect x="0" y="0" width="254" height="86" rx="14" fill="${t.cardBg}" stroke="${t.cardBorder}" stroke-width="1.2" />
+    <text x="18" y="28" class="sans" font-size="12.5" font-weight="700" fill="${t.textMuted}">Public Repositories</text>
+    <text x="18" y="62" class="sans" font-size="30" font-weight="900" fill="${t.emeraldBright}">${esc(stats.publicRepos)}</text>
+    <text x="68" y="62" class="sans" font-size="13" font-weight="600" fill="${t.textSecondary}">${esc(stats.ownReposCount)} repo gốc · ${esc(stats.forkCount)} fork</text>
+
+    <rect x="270" y="0" width="258" height="86" rx="14" fill="${t.cardBg}" stroke="${t.cardBorder}" stroke-width="1.2" />
+    <text x="288" y="28" class="sans" font-size="12.5" font-weight="700" fill="${t.textMuted}">Push Gần Đây (Public)</text>
+    <text x="288" y="62" class="sans" font-size="30" font-weight="900" fill="${t.amberBright}">${esc(stats.recentPushCommits)}</text>
+    <text x="346" y="62" class="sans" font-size="13" font-weight="600" fill="${t.textSecondary}">commits / ${esc(stats.recentActiveDays)} ngày</text>
+
+    <rect x="0" y="102" width="254" height="86" rx="14" fill="${t.cardBg}" stroke="${t.cardBorder}" stroke-width="1.2" />
+    <text x="18" y="130" class="sans" font-size="12.5" font-weight="700" fill="${t.textMuted}">Đóng góp công khai (365d)</text>
+    <text x="18" y="164" class="sans" font-size="30" font-weight="900" fill="${t.textPrimary}">${esc(contribDisplay)}</text>
+    <text x="86" y="164" class="sans" font-size="13" font-weight="600" fill="${t.textSecondary}">chuỗi max ${esc(stats.longestStreakDays)}d</text>
+
+    <rect x="270" y="102" width="258" height="86" rx="14" fill="${t.cardBg}" stroke="${t.cardBorder}" stroke-width="1.2" />
+    <text x="288" y="130" class="sans" font-size="12.5" font-weight="700" fill="${t.textMuted}">Tài khoản &amp; Tương tác</text>
+    <text x="288" y="164" class="sans" font-size="22" font-weight="800" fill="${t.cyan}">${esc(stats.followers)} followers · ${esc(stats.totalStars)} ★</text>
+  </g>
+
+  <text x="28" y="302" class="mono" font-size="11.5" font-weight="600" fill="${t.textMuted}">Tham gia GitHub: 11/2023  ·  Cập nhật: ${esc(stats.updatedAtIct)}</text>
+</svg>`;
+}
+
+function renderStatsLangsSvg(themeName, stats) {
   const t = THEMES[themeName];
   const langPalette = [t.emeraldBright, t.amberBright, t.cyan, "#a78bfa", t.textMuted];
   const langs = stats.topLanguages || [];
-  const barWidth = 508;
+  const barWidth = 524;
 
   let stackedSegments = "";
   let bx = 0;
@@ -575,23 +618,18 @@ function renderStatsSvg(themeName, stats) {
   langs.forEach((lang, idx) => {
     const y = 120 + idx * 34;
     const color = langPalette[idx % langPalette.length];
-    const fillW = Math.max(6, Math.round((lang.pct / 100) * 218));
+    const fillW = Math.max(6, Math.round((lang.pct / 100) * 212));
     const delay = (idx * 0.2).toFixed(1);
-    langRows += `<g transform="translate(32, ${y})">
+    langRows += `<g transform="translate(28, ${y})">
       <circle cx="6" cy="9" r="5" fill="${color}" />
       <text x="20" y="13" class="sans" font-size="13.5" font-weight="700" fill="${t.textPrimary}">${esc(lang.name)}</text>
-      <rect x="180" y="4" width="218" height="10" rx="5" fill="${t.trackBg}" />
-      <rect x="180" y="4" width="${fillW}" height="10" rx="5" fill="${color}" class="barGrow" style="animation-delay:${delay}s" />
-      <text x="508" y="13" text-anchor="end" class="mono" font-size="12" font-weight="700" fill="${t.textSecondary}">${esc(lang.pct)}% · ${esc(formatBytes(lang.bytes))}</text>
+      <rect x="176" y="4" width="212" height="10" rx="5" fill="${t.trackBg}" />
+      <rect x="176" y="4" width="${fillW}" height="10" rx="5" fill="${color}" class="barGrow" style="animation-delay:${delay}s" />
+      <text x="524" y="13" text-anchor="end" class="mono" font-size="12" font-weight="700" fill="${t.textSecondary}">${esc(lang.pct)}% · ${esc(formatBytes(lang.bytes))}</text>
     </g>`;
   });
 
-  const contribDisplay =
-    stats.totalContributions365 && stats.totalContributions365 > stats.publicContributions365
-      ? `${stats.totalContributions365} (API)`
-      : `${stats.publicContributions365}`;
-
-  return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 326" width="1200" height="326" role="img" aria-label="Thống kê GitHub thực tế của vinh2908">
+  return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 584 322" width="584" height="322" role="img" aria-label="Tỷ lệ ngôn ngữ theo byte code thực tế của vinh2908">
   <defs>
     <clipPath id="langBarClip-${themeName}">
       <rect x="0" y="0" width="${barWidth}" height="14" rx="7" />
@@ -607,50 +645,17 @@ function renderStatsSvg(themeName, stats) {
     .barGrow { animation: barReveal 1.3s ease-out both; transform-origin: left center; }
     ${REDUCED_MOTION_CSS}
   </style>
+  <rect x="2" y="2" width="580" height="318" rx="22" fill="${t.bgInner}" stroke="${t.cardBorder}" stroke-width="1.4" />
+  <text x="28" y="38" class="sans" font-size="18.5" font-weight="800" fill="${t.textPrimary}">TỶ LỆ NGÔN NGỮ (THEO BYTE CODE)</text>
+  <text x="28" y="58" class="mono" font-size="11.5" font-weight="600" fill="${t.textMuted}">Tổng dung lượng ${esc(stats.ownReposCount)} repo công khai: ${esc(formatBytes(stats.totalBytes || 0))}</text>
 
-  <!-- Left Card: Real GitHub Counters -->
-  <rect x="2" y="2" width="584" height="322" rx="22" fill="${t.bgInner}" stroke="${t.cardBorder}" stroke-width="1.4" />
-  <text x="28" y="38" class="sans" font-size="18.5" font-weight="800" fill="${t.textPrimary}">THỐNG KÊ GITHUB THỰC TẾ</text>
-  <text x="28" y="58" class="mono" font-size="11.5" font-weight="600" fill="${t.textMuted}">Lấy trực tiếp từ GitHub API · Không thổi phồng số liệu</text>
-  <line x1="28" y1="72" x2="558" y2="72" stroke="${t.cardBorder}" stroke-width="1" opacity="0.7" />
-
-  <g transform="translate(28, 88)">
-    <rect x="0" y="0" width="256" height="86" rx="14" fill="${t.cardBg}" stroke="${t.cardBorder}" stroke-width="1.2" />
-    <text x="18" y="28" class="sans" font-size="12.5" font-weight="700" fill="${t.textMuted}">Public Repositories</text>
-    <text x="18" y="62" class="sans" font-size="30" font-weight="900" fill="${t.emeraldBright}">${esc(stats.publicRepos)}</text>
-    <text x="68" y="62" class="sans" font-size="13" font-weight="600" fill="${t.textSecondary}">${esc(stats.ownReposCount)} repo gốc · ${esc(stats.forkCount)} fork</text>
-
-    <rect x="272" y="0" width="258" height="86" rx="14" fill="${t.cardBg}" stroke="${t.cardBorder}" stroke-width="1.2" />
-    <text x="290" y="28" class="sans" font-size="12.5" font-weight="700" fill="${t.textMuted}">Push Gần Đây (Public)</text>
-    <text x="290" y="62" class="sans" font-size="30" font-weight="900" fill="${t.amberBright}">${esc(stats.recentPushCommits)}</text>
-    <text x="348" y="62" class="sans" font-size="13" font-weight="600" fill="${t.textSecondary}">commits / ${esc(stats.recentActiveDays)} ngày</text>
-
-    <rect x="0" y="102" width="256" height="86" rx="14" fill="${t.cardBg}" stroke="${t.cardBorder}" stroke-width="1.2" />
-    <text x="18" y="130" class="sans" font-size="12.5" font-weight="700" fill="${t.textMuted}">Đóng góp công khai (365d)</text>
-    <text x="18" y="164" class="sans" font-size="30" font-weight="900" fill="${t.textPrimary}">${esc(contribDisplay)}</text>
-    <text x="86" y="164" class="sans" font-size="13" font-weight="600" fill="${t.textSecondary}">chuỗi max ${esc(stats.longestStreakDays)}d</text>
-
-    <rect x="272" y="102" width="258" height="86" rx="14" fill="${t.cardBg}" stroke="${t.cardBorder}" stroke-width="1.2" />
-    <text x="290" y="130" class="sans" font-size="12.5" font-weight="700" fill="${t.textMuted}">Tài khoản &amp; Tương tác</text>
-    <text x="290" y="164" class="sans" font-size="22" font-weight="800" fill="${t.cyan}">${esc(stats.followers)} followers · ${esc(stats.totalStars)} ★</text>
-  </g>
-
-  <text x="28" y="302" class="mono" font-size="11.5" font-weight="600" fill="${t.textMuted}">Tham gia GitHub: 11/2023  ·  Cập nhật: ${esc(stats.updatedAtIct)}</text>
-
-  <!-- Right Card: Real Code Byte Distribution -->
-  <rect x="614" y="2" width="584" height="322" rx="22" fill="${t.bgInner}" stroke="${t.cardBorder}" stroke-width="1.4" />
-  <text x="646" y="38" class="sans" font-size="18.5" font-weight="800" fill="${t.textPrimary}">TỶ LỆ NGÔN NGỮ (THEO BYTE CODE)</text>
-  <text x="646" y="58" class="mono" font-size="11.5" font-weight="600" fill="${t.textMuted}">Tổng dung lượng ${esc(stats.ownReposCount)} repo công khai: ${esc(formatBytes(stats.totalBytes || 0))}</text>
-
-  <g transform="translate(646, 82)" clip-path="url(#langBarClip-${themeName})">
+  <g transform="translate(28, 82)" clip-path="url(#langBarClip-${themeName})">
     ${stackedSegments}
   </g>
 
-  <g transform="translate(614, 0)">
-    ${langRows}
-  </g>
+  ${langRows}
 
-  <text x="646" y="302" class="mono" font-size="11.5" font-weight="600" fill="${t.textMuted}">GitHub Actions Daily Cron (08:00 ICT) · Zero-Cost Automation</text>
+  <text x="28" y="302" class="mono" font-size="11.5" font-weight="600" fill="${t.textMuted}">GitHub Actions Daily Cron (08:00 ICT) · Zero-Cost Automation</text>
 </svg>`;
 }
 
@@ -707,7 +712,8 @@ export function generateAllSvgs(stats) {
     fs.writeFileSync(path.join(ASSETS_DIR, `hero-${theme}.svg`), renderHeroSvg(theme, stats), "utf8");
     fs.writeFileSync(path.join(ASSETS_DIR, `about-${theme}.svg`), renderAboutSvg(theme), "utf8");
     fs.writeFileSync(path.join(ASSETS_DIR, `stack-${theme}.svg`), renderStackSvg(theme), "utf8");
-    fs.writeFileSync(path.join(ASSETS_DIR, `stats-${theme}.svg`), renderStatsSvg(theme, stats), "utf8");
+    fs.writeFileSync(path.join(ASSETS_DIR, `stats-overview-${theme}.svg`), renderStatsOverviewSvg(theme, stats), "utf8");
+    fs.writeFileSync(path.join(ASSETS_DIR, `stats-langs-${theme}.svg`), renderStatsLangsSvg(theme, stats), "utf8");
     fs.writeFileSync(path.join(ASSETS_DIR, `footer-${theme}.svg`), renderFooterSvg(theme), "utf8");
 
     for (const proj of PROJECTS) {
