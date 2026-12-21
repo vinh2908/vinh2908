@@ -11,17 +11,17 @@
   "longestStreakDays": 4,
   "recentPushCommits": 91,
   "recentActiveDays": 18,
-  "totalBytes": 8209018,
+  "totalBytes": 8251109,
   "topLanguages": [
     {
       "name": "TypeScript",
       "bytes": 7760055,
-      "pct": 94.5
+      "pct": 94
     },
     {
       "name": "JavaScript",
-      "bytes": 204650,
-      "pct": 2.5
+      "bytes": 246741,
+      "pct": 3
     },
     {
       "name": "HTML",
@@ -125,5 +125,5 @@
     0,
     0
   ],
-  "updatedAtIct": "22:22 21/12/2026 ICT"
+  "updatedAtIct": "22:23 21/12/2026 ICT"
 }

@@ -48,16 +48,16 @@
     <text x="290" y="164" class="sans" font-size="22" font-weight="800" fill="#0284c7">0 followers · 0 ★</text>
   </g>
 
-  <text x="28" y="302" class="mono" font-size="11.5" font-weight="600" fill="#60776d">Tham gia GitHub: 11/2023  ·  Cập nhật: 22:22 21/12/2026 ICT</text>
+  <text x="28" y="302" class="mono" font-size="11.5" font-weight="600" fill="#60776d">Tham gia GitHub: 11/2023  ·  Cập nhật: 22:23 21/12/2026 ICT</text>
 
   <!-- Right Card: Real Code Byte Distribution -->
   <rect x="614" y="2" width="584" height="322" rx="22" fill="#fafbf8" stroke="#cde0d5" stroke-width="1.4" />
   <text x="646" y="38" class="sans" font-size="18.5" font-weight="800" fill="#0f1d18">TỶ LỆ NGÔN NGỮ (THEO BYTE CODE)</text>
-  <text x="646" y="58" class="mono" font-size="11.5" font-weight="600" fill="#60776d">Tổng dung lượng 15 repo công khai: 8.21 MB</text>
+  <text x="646" y="58" class="mono" font-size="11.5" font-weight="600" fill="#60776d">Tổng dung lượng 15 repo công khai: 8.25 MB</text>
 
   <g transform="translate(646, 82)" clip-path="url(#langBarClip-light)">
-    <rect x="0" y="0" width="480" height="14" fill="#145341" />
-<rect x="480" y="0" width="13" height="14" fill="#f59e0b" />
+    <rect x="0" y="0" width="478" height="14" fill="#145341" />
+<rect x="478" y="0" width="15" height="14" fill="#f59e0b" />
 <rect x="493" y="0" width="9" height="14" fill="#0284c7" />
 <rect x="502" y="0" width="5" height="14" fill="#a78bfa" />
 <rect x="507" y="0" width="4" height="14" fill="#60776d" />
@@ -69,14 +69,14 @@
       <circle cx="6" cy="9" r="5" fill="#145341" />
       <text x="20" y="13" class="sans" font-size="13.5" font-weight="700" fill="#0f1d18">TypeScript</text>
       <rect x="180" y="4" width="218" height="10" rx="5" fill="#e3ede7" />
-      <rect x="180" y="4" width="206" height="10" rx="5" fill="#145341" class="barGrow" style="animation-delay:0.0s" />
-      <text x="508" y="13" text-anchor="end" class="mono" font-size="12" font-weight="700" fill="#3d554c">94.5% · 7.76 MB</text>
+      <rect x="180" y="4" width="205" height="10" rx="5" fill="#145341" class="barGrow" style="animation-delay:0.0s" />
+      <text x="508" y="13" text-anchor="end" class="mono" font-size="12" font-weight="700" fill="#3d554c">94% · 7.76 MB</text>
     </g><g transform="translate(32, 154)">
       <circle cx="6" cy="9" r="5" fill="#f59e0b" />
       <text x="20" y="13" class="sans" font-size="13.5" font-weight="700" fill="#0f1d18">JavaScript</text>
       <rect x="180" y="4" width="218" height="10" rx="5" fill="#e3ede7" />
-      <rect x="180" y="4" width="6" height="10" rx="5" fill="#f59e0b" class="barGrow" style="animation-delay:0.2s" />
-      <text x="508" y="13" text-anchor="end" class="mono" font-size="12" font-weight="700" fill="#3d554c">2.5% · 204.7 KB</text>
+      <rect x="180" y="4" width="7" height="10" rx="5" fill="#f59e0b" class="barGrow" style="animation-delay:0.2s" />
+      <text x="508" y="13" text-anchor="end" class="mono" font-size="12" font-weight="700" fill="#3d554c">3% · 246.7 KB</text>
     </g><g transform="translate(32, 188)">
       <circle cx="6" cy="9" r="5" fill="#0284c7" />
       <text x="20" y="13" class="sans" font-size="13.5" font-weight="700" fill="#0f1d18">HTML</text>
