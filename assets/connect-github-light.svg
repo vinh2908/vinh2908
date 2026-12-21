@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 218 66" width="218" height="66" role="img" aria-label="GitHub @vinh2908">
+  <style>
+    .sans { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, 'Noto Sans', Arial, sans-serif; }
+    .mono { font-family: 'JetBrains Mono', 'Cascadia Code', Consolas, ui-monospace, monospace; }
+  </style>
+  <rect x="1.5" y="1.5" width="215" height="63" rx="16" fill="#ffffff" stroke="#cde0d5" stroke-width="1.5" />
+  <circle cx="22" cy="33" r="5.5" fill="#145341" />
+  <text x="36" y="29" class="sans" font-size="14" font-weight="800" fill="#0f1d18">GitHub @vinh2908</text>
+  <text x="36" y="47" class="mono" font-size="10.5" font-weight="600" fill="#60776d">16 repos · Full-stack</text>
+</svg>

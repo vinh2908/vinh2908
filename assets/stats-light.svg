@@ -1,0 +1,102 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 326" width="1200" height="326" role="img" aria-label="Thống kê GitHub thực tế của vinh2908">
+  <defs>
+    <clipPath id="langBarClip-light">
+      <rect x="0" y="0" width="508" height="14" rx="7" />
+    </clipPath>
+  </defs>
+  <style>
+    .sans { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, 'Noto Sans', Arial, sans-serif; }
+    .mono { font-family: 'JetBrains Mono', 'Cascadia Code', Consolas, ui-monospace, monospace; }
+    @keyframes barReveal {
+      0% { transform: scaleX(0.08); opacity: 0.4; }
+      100% { transform: scaleX(1); opacity: 1; }
+    }
+    .barGrow { animation: barReveal 1.3s ease-out both; transform-origin: left center; }
+    
+  @media (prefers-reduced-motion: reduce) {
+    * { animation: none !important; transition: none !important; }
+    .phrase-1 { opacity: 1 !important; transform: translateY(0) !important; }
+    .phrase-2, .phrase-3, .phrase-4 { opacity: 0 !important; }
+  }
+
+  </style>
+
+  <!-- Left Card: Real GitHub Counters -->
+  <rect x="2" y="2" width="584" height="322" rx="22" fill="#fafbf8" stroke="#cde0d5" stroke-width="1.4" />
+  <text x="28" y="38" class="sans" font-size="18.5" font-weight="800" fill="#0f1d18">THỐNG KÊ GITHUB THỰC TẾ</text>
+  <text x="28" y="58" class="mono" font-size="11.5" font-weight="600" fill="#60776d">Lấy trực tiếp từ GitHub API · Không thổi phồng số liệu</text>
+  <line x1="28" y1="72" x2="558" y2="72" stroke="#cde0d5" stroke-width="1" opacity="0.7" />
+
+  <g transform="translate(28, 88)">
+    <rect x="0" y="0" width="256" height="86" rx="14" fill="#ffffff" stroke="#cde0d5" stroke-width="1.2" />
+    <text x="18" y="28" class="sans" font-size="12.5" font-weight="700" fill="#60776d">Public Repositories</text>
+    <text x="18" y="62" class="sans" font-size="30" font-weight="900" fill="#145341">16</text>
+    <text x="68" y="62" class="sans" font-size="13" font-weight="600" fill="#3d554c">15 repo gốc · 1 fork</text>
+
+    <rect x="272" y="0" width="258" height="86" rx="14" fill="#ffffff" stroke="#cde0d5" stroke-width="1.2" />
+    <text x="290" y="28" class="sans" font-size="12.5" font-weight="700" fill="#60776d">Push Gần Đây (Public)</text>
+    <text x="290" y="62" class="sans" font-size="30" font-weight="900" fill="#f59e0b">91</text>
+    <text x="348" y="62" class="sans" font-size="13" font-weight="600" fill="#3d554c">commits / 18 ngày</text>
+
+    <rect x="0" y="102" width="256" height="86" rx="14" fill="#ffffff" stroke="#cde0d5" stroke-width="1.2" />
+    <text x="18" y="130" class="sans" font-size="12.5" font-weight="700" fill="#60776d">Đóng góp công khai (365d)</text>
+    <text x="18" y="164" class="sans" font-size="30" font-weight="900" fill="#0f1d18">24</text>
+    <text x="86" y="164" class="sans" font-size="13" font-weight="600" fill="#3d554c">chuỗi max 4d</text>
+
+    <rect x="272" y="102" width="258" height="86" rx="14" fill="#ffffff" stroke="#cde0d5" stroke-width="1.2" />
+    <text x="290" y="130" class="sans" font-size="12.5" font-weight="700" fill="#60776d">Tài khoản &amp; Tương tác</text>
+    <text x="290" y="164" class="sans" font-size="22" font-weight="800" fill="#0284c7">0 followers · 0 ★</text>
+  </g>
+
+  <text x="28" y="302" class="mono" font-size="11.5" font-weight="600" fill="#60776d">Tham gia GitHub: 11/2023  ·  Cập nhật: 22:22 21/12/2026 ICT</text>
+
+  <!-- Right Card: Real Code Byte Distribution -->
+  <rect x="614" y="2" width="584" height="322" rx="22" fill="#fafbf8" stroke="#cde0d5" stroke-width="1.4" />
+  <text x="646" y="38" class="sans" font-size="18.5" font-weight="800" fill="#0f1d18">TỶ LỆ NGÔN NGỮ (THEO BYTE CODE)</text>
+  <text x="646" y="58" class="mono" font-size="11.5" font-weight="600" fill="#60776d">Tổng dung lượng 15 repo công khai: 8.21 MB</text>
+
+  <g transform="translate(646, 82)" clip-path="url(#langBarClip-light)">
+    <rect x="0" y="0" width="480" height="14" fill="#145341" />
+<rect x="480" y="0" width="13" height="14" fill="#f59e0b" />
+<rect x="493" y="0" width="9" height="14" fill="#0284c7" />
+<rect x="502" y="0" width="5" height="14" fill="#a78bfa" />
+<rect x="507" y="0" width="4" height="14" fill="#60776d" />
+
+  </g>
+
+  <g transform="translate(614, 0)">
+    <g transform="translate(32, 120)">
+      <circle cx="6" cy="9" r="5" fill="#145341" />
+      <text x="20" y="13" class="sans" font-size="13.5" font-weight="700" fill="#0f1d18">TypeScript</text>
+      <rect x="180" y="4" width="218" height="10" rx="5" fill="#e3ede7" />
+      <rect x="180" y="4" width="206" height="10" rx="5" fill="#145341" class="barGrow" style="animation-delay:0.0s" />
+      <text x="508" y="13" text-anchor="end" class="mono" font-size="12" font-weight="700" fill="#3d554c">94.5% · 7.76 MB</text>
+    </g><g transform="translate(32, 154)">
+      <circle cx="6" cy="9" r="5" fill="#f59e0b" />
+      <text x="20" y="13" class="sans" font-size="13.5" font-weight="700" fill="#0f1d18">JavaScript</text>
+      <rect x="180" y="4" width="218" height="10" rx="5" fill="#e3ede7" />
+      <rect x="180" y="4" width="6" height="10" rx="5" fill="#f59e0b" class="barGrow" style="animation-delay:0.2s" />
+      <text x="508" y="13" text-anchor="end" class="mono" font-size="12" font-weight="700" fill="#3d554c">2.5% · 204.7 KB</text>
+    </g><g transform="translate(32, 188)">
+      <circle cx="6" cy="9" r="5" fill="#0284c7" />
+      <text x="20" y="13" class="sans" font-size="13.5" font-weight="700" fill="#0f1d18">HTML</text>
+      <rect x="180" y="4" width="218" height="10" rx="5" fill="#e3ede7" />
+      <rect x="180" y="4" width="6" height="10" rx="5" fill="#0284c7" class="barGrow" style="animation-delay:0.4s" />
+      <text x="508" y="13" text-anchor="end" class="mono" font-size="12" font-weight="700" fill="#3d554c">1.7% · 142.5 KB</text>
+    </g><g transform="translate(32, 222)">
+      <circle cx="6" cy="9" r="5" fill="#a78bfa" />
+      <text x="20" y="13" class="sans" font-size="13.5" font-weight="700" fill="#0f1d18">CSS</text>
+      <rect x="180" y="4" width="218" height="10" rx="5" fill="#e3ede7" />
+      <rect x="180" y="4" width="6" height="10" rx="5" fill="#a78bfa" class="barGrow" style="animation-delay:0.6s" />
+      <text x="508" y="13" text-anchor="end" class="mono" font-size="12" font-weight="700" fill="#3d554c">0.9% · 77.5 KB</text>
+    </g><g transform="translate(32, 256)">
+      <circle cx="6" cy="9" r="5" fill="#60776d" />
+      <text x="20" y="13" class="sans" font-size="13.5" font-weight="700" fill="#0f1d18">Khác (Java/Kotlin...)</text>
+      <rect x="180" y="4" width="218" height="10" rx="5" fill="#e3ede7" />
+      <rect x="180" y="4" width="6" height="10" rx="5" fill="#60776d" class="barGrow" style="animation-delay:0.8s" />
+      <text x="508" y="13" text-anchor="end" class="mono" font-size="12" font-weight="700" fill="#3d554c">0.3% · 24.3 KB</text>
+    </g>
+  </g>
+
+  <text x="646" y="302" class="mono" font-size="11.5" font-weight="600" fill="#60776d">GitHub Actions Daily Cron (08:00 ICT) · Zero-Cost Automation</text>
+</svg>

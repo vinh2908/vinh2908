@@ -1,0 +1,247 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 370" width="1200" height="370" role="img" aria-label="NVINIO — Nguyễn Văn Vinh Full-Stack Developer">
+  <defs>
+    <linearGradient id="heroBg-dark" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#07130f" />
+      <stop offset="55%" stop-color="#0b1f18" />
+      <stop offset="100%" stop-color="#0f271e" />
+    </linearGradient>
+    <linearGradient id="brandGrad-dark" x1="0%" y1="0%" x2="200%" y2="0%">
+      <stop offset="0%" stop-color="#34d399" />
+      <stop offset="35%" stop-color="#fbbf24" />
+      <stop offset="68%" stop-color="#10b981" />
+      <stop offset="100%" stop-color="#34d399" />
+      <animateTransform attributeName="gradientTransform" type="translate" from="-0.5 0" to="0.5 0" dur="7s" repeatCount="indefinite" />
+    </linearGradient>
+    <linearGradient id="accentBar-dark" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#10b981" />
+      <stop offset="55%" stop-color="#f59e0b" />
+      <stop offset="100%" stop-color="#38bdf8" />
+    </linearGradient>
+    <radialGradient id="glow1-dark" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#10b981" stop-opacity="0.24" />
+      <stop offset="100%" stop-color="#10b981" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="glow2-dark" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#f59e0b" stop-opacity="0.2" />
+      <stop offset="100%" stop-color="#f59e0b" stop-opacity="0" />
+    </radialGradient>
+    <pattern id="dotPattern-dark" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.2" fill="rgba(52, 211, 153, 0.14)" />
+    </pattern>
+    <clipPath id="phraseClip-dark">
+      <rect x="44" y="216" width="675" height="44" rx="6" />
+    </clipPath>
+  </defs>
+
+  <style>
+    .sans { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, 'Noto Sans', Arial, sans-serif; }
+    .mono { font-family: 'JetBrains Mono', 'Cascadia Code', Consolas, ui-monospace, monospace; }
+    @keyframes orbDrift {
+      0% { transform: translate(0px, 0px) scale(1); }
+      100% { transform: translate(22px, -16px) scale(1.08); }
+    }
+    @keyframes ping {
+      0%, 100% { opacity: 1; transform: scale(1); }
+      50% { opacity: 0.4; transform: scale(0.82); }
+    }
+    @keyframes tileWave {
+      0%, 100% { opacity: 0.45; }
+      45% { opacity: 1; }
+    }
+    @keyframes blink {
+      0%, 49% { opacity: 1; }
+      50%, 100% { opacity: 0; }
+    }
+    @keyframes p1 {
+      0%, 21% { opacity: 1; transform: translateY(0px); }
+      25%, 96% { opacity: 0; transform: translateY(-18px); }
+      100% { opacity: 1; transform: translateY(0px); }
+    }
+    @keyframes p2 {
+      0%, 22% { opacity: 0; transform: translateY(18px); }
+      26%, 46% { opacity: 1; transform: translateY(0px); }
+      50%, 100% { opacity: 0; transform: translateY(-18px); }
+    }
+    @keyframes p3 {
+      0%, 47% { opacity: 0; transform: translateY(18px); }
+      51%, 71% { opacity: 1; transform: translateY(0px); }
+      75%, 100% { opacity: 0; transform: translateY(-18px); }
+    }
+    @keyframes p4 {
+      0%, 72% { opacity: 0; transform: translateY(18px); }
+      76%, 96% { opacity: 1; transform: translateY(0px); }
+      100% { opacity: 0; transform: translateY(-18px); }
+    }
+    @keyframes scanDash {
+      0% { stroke-dashoffset: 440; }
+      100% { stroke-dashoffset: 0; }
+    }
+    .orbA { animation: orbDrift 8s ease-in-out infinite alternate; }
+    .orbB { animation: orbDrift 10s ease-in-out infinite alternate-reverse; }
+    .pulseDot { animation: ping 2.2s ease-in-out infinite; transform-origin: center; }
+    .tile { animation: tileWave 3.8s ease-in-out infinite; }
+    .cursor { animation: blink 1s step-end infinite; }
+    .phrase-1 { animation: p1 16s ease-in-out infinite; }
+    .phrase-2 { opacity: 0; animation: p2 16s ease-in-out infinite; }
+    .phrase-3 { opacity: 0; animation: p3 16s ease-in-out infinite; }
+    .phrase-4 { opacity: 0; animation: p4 16s ease-in-out infinite; }
+    .spark { stroke-dasharray: 440; animation: scanDash 3.6s ease-out infinite alternate; }
+    
+  @media (prefers-reduced-motion: reduce) {
+    * { animation: none !important; transition: none !important; }
+    .phrase-1 { opacity: 1 !important; transform: translateY(0) !important; }
+    .phrase-2, .phrase-3, .phrase-4 { opacity: 0 !important; }
+  }
+
+  </style>
+
+  <!-- Card frame -->
+  <rect x="2" y="2" width="1196" height="366" rx="24" fill="url(#heroBg-dark)" stroke="#1d4a3a" stroke-width="1.5" />
+  <rect x="2" y="2" width="1196" height="366" rx="24" fill="url(#dotPattern-dark)" />
+  <circle cx="980" cy="110" r="240" fill="url(#glow1-dark)" class="orbA" />
+  <circle cx="190" cy="310" r="200" fill="url(#glow2-dark)" class="orbB" />
+
+  <!-- Top accent stripe -->
+  <rect x="44" y="2" width="1112" height="3.5" rx="2" fill="url(#accentBar-dark)" opacity="0.9" />
+
+  <!-- Top window bar -->
+  <circle cx="56" cy="34" r="5" fill="#fb7185" opacity="0.9" />
+  <circle cx="74" cy="34" r="5" fill="#fbbf24" opacity="0.9" />
+  <circle cx="92" cy="34" r="5" fill="#34d399" opacity="0.9" />
+  <text x="116" y="38" class="mono" font-size="12.5" font-weight="600" fill="#73998a">github.com/vinh2908  ·  nvinio.shop  ·  Đà Nẵng, VN</text>
+
+  <rect x="850" y="20" width="306" height="28" rx="14" fill="#133327" stroke="#235c47" stroke-width="1" />
+  <circle cx="870" cy="34" r="4.5" fill="#34d399" class="pulseDot" />
+  <text x="884" y="38.5" class="sans" font-size="12" font-weight="700" fill="#eef7f3">Đang xây dựng sản phẩm thương mại · DTU</text>
+
+  <line x1="44" y1="58" x2="1156" y2="58" stroke="#1d4a3a" stroke-width="1" opacity="0.65" />
+
+  <!-- Left Hero Content -->
+  <text x="44" y="148" class="sans" font-size="78" font-weight="900" letter-spacing="3" fill="url(#brandGrad-dark)">NVINIO</text>
+
+  <rect x="372" y="102" width="232" height="32" rx="16" fill="#fbbf24" opacity="0.95" />
+  <text x="488" y="122.5" text-anchor="middle" class="sans" font-size="13.5" font-weight="800" fill="#0b1f17">NGUYỄN VĂN VINH · DTU</text>
+
+  <text x="46" y="190" class="sans" font-size="21" font-weight="700" fill="#eef7f3">Full-Stack Developer &amp; Product Builder tại Đà Nẵng</text>
+
+  <!-- Rotating animated phrases -->
+  <rect x="44" y="214" width="676" height="48" rx="12" fill="#133327" stroke="#235c47" stroke-width="1" />
+  <text x="60" y="244" class="mono" font-size="16" font-weight="800" fill="#fbbf24">&gt;</text>
+  <g clip-path="url(#phraseClip-dark)">
+    <text x="80" y="243.5" class="sans phrase-1" font-size="15.5" font-weight="600" fill="#eef7f3">Xây dựng sản phẩm thương mại thật — từ ý tưởng tới production</text>
+    <text x="80" y="243.5" class="sans phrase-2" font-size="15.5" font-weight="600" fill="#eef7f3">GreenHouse · NVINIO Shop · CaNhanh · MapleLens · ShopHub</text>
+    <text x="80" y="243.5" class="sans phrase-3" font-size="15.5" font-weight="600" fill="#eef7f3">TypeScript · Next.js · React Native · NestJS · PostgreSQL · Gemini AI</text>
+    <text x="80" y="243.5" class="sans phrase-4" font-size="15.5" font-weight="600" fill="#eef7f3">Web đẹp, bán được hàng, xem demo thật trước khi mua · nvinio.shop</text>
+  </g>
+  <rect x="698" y="228" width="3" height="20" rx="1.5" fill="#fbbf24" class="cursor" />
+
+  <!-- Bottom 3 KPI pills -->
+  <g transform="translate(44, 282)">
+    <rect x="0" y="0" width="212" height="58" rx="14" fill="#0f271e" stroke="#1d4a3a" stroke-width="1.2" />
+    <text x="16" y="24" class="sans" font-size="11.5" font-weight="700" fill="#73998a">REPOS CÔNG KHAI</text>
+    <text x="16" y="45" class="sans" font-size="20" font-weight="800" fill="#34d399">16 <tspan font-size="12.5" font-weight="600" fill="#9dc2b3">(15 dự án gốc)</tspan></text>
+
+    <rect x="228" y="0" width="222" height="58" rx="14" fill="#0f271e" stroke="#1d4a3a" stroke-width="1.2" />
+    <text x="244" y="24" class="sans" font-size="11.5" font-weight="700" fill="#73998a">CHỦ LỰC CODEBASE</text>
+    <text x="244" y="45" class="sans" font-size="20" font-weight="800" fill="#fbbf24">94.5% <tspan font-size="12.5" font-weight="600" fill="#9dc2b3">TypeScript thật</tspan></text>
+
+    <rect x="466" y="0" width="254" height="58" rx="14" fill="#0f271e" stroke="#1d4a3a" stroke-width="1.2" />
+    <text x="482" y="24" class="sans" font-size="11.5" font-weight="700" fill="#73998a">ĐÓNG GÓP &amp; HOẠT ĐỘNG</text>
+    <text x="482" y="45" class="sans" font-size="20" font-weight="800" fill="#eef7f3">24 <tspan font-size="12.5" font-weight="600" fill="#9dc2b3">đóng góp công khai</tspan></text>
+  </g>
+
+  <!-- Right Panel: Waving Contribution Matrix -->
+  <g transform="translate(768, 82)">
+    <rect x="0" y="0" width="388" height="258" rx="18" fill="#0f271e" stroke="#1d4a3a" stroke-width="1.3" />
+    <text x="18" y="28" class="mono" font-size="12" font-weight="700" fill="#34d399">NHỊP ĐÓNG GÓP · 12 TUẦN QUA</text>
+    <circle cx="364" cy="24" r="4" fill="#fbbf24" class="pulseDot" />
+    <line x1="18" y1="42" x2="370" y2="42" stroke="#1d4a3a" stroke-width="1" opacity="0.7" />
+    <rect x="29" y="58" width="21" height="16" rx="4" fill="#122b22" opacity="0.75" class="tile" style="animation-delay:0.00s" />
+<rect x="29" y="80" width="21" height="16" rx="4" fill="#122b22" opacity="0.75" class="tile" style="animation-delay:0.16s" />
+<rect x="29" y="102" width="21" height="16" rx="4" fill="#122b22" opacity="0.75" class="tile" style="animation-delay:0.32s" />
+<rect x="29" y="124" width="21" height="16" rx="4" fill="#122b22" opacity="0.75" class="tile" style="animation-delay:0.48s" />
+<rect x="29" y="146" width="21" height="16" rx="4" fill="#122b22" opacity="0.75" class="tile" style="animation-delay:0.64s" />
+<rect x="29" y="168" width="21" height="16" rx="4" fill="#122b22" opacity="0.75" class="tile" style="animation-delay:0.80s" />
+<rect x="29" y="190" width="21" height="16" rx="4" fill="#122b22" opacity="0.75" class="tile" style="animation-delay:0.96s" />
+<rect x="57" y="58" width="21" height="16" rx="4" fill="#122b22" opacity="0.75" class="tile" style="animation-delay:0.16s" />
+<rect x="57" y="80" width="21" height="16" rx="4" fill="#122b22" opacity="0.75" class="tile" style="animation-delay:0.32s" />
+<rect x="57" y="102" width="21" height="16" rx="4" fill="#122b22" opacity="0.75" class="tile" style="animation-delay:0.48s" />
+<rect x="57" y="124" width="21" height="16" rx="4" fill="#122b22" opacity="0.75" class="tile" style="animation-delay:0.64s" />
+<rect x="57" y="146" width="21" height="16" rx="4" fill="#122b22" opacity="0.75" class="tile" style="animation-delay:0.80s" />
+<rect x="57" y="168" width="21" height="16" rx="4" fill="#122b22" opacity="0.75" class="tile" style="animation-delay:0.96s" />
+<rect x="57" y="190" width="21" height="16" rx="4" fill="#122b22" opacity="0.75" class="tile" style="animation-delay:1.12s" />
+<rect x="85" y="58" width="21" height="16" rx="4" fill="#122b22" opacity="0.75" class="tile" style="animation-delay:0.32s" />
+<rect x="85" y="80" width="21" height="16" rx="4" fill="#122b22" opacity="0.75" class="tile" style="animation-delay:0.48s" />
+<rect x="85" y="102" width="21" height="16" rx="4" fill="#122b22" opacity="0.75" class="tile" style="animation-delay:0.64s" />
+<rect x="85" y="124" width="21" height="16" rx="4" fill="#122b22" opacity="0.75" class="tile" style="animation-delay:0.80s" />
+<rect x="85" y="146" width="21" height="16" rx="4" fill="#0f513b" opacity="0.95" class="tile" style="animation-delay:0.96s" />
+<rect x="85" y="168" width="21" height="16" rx="4" fill="#122b22" opacity="0.75" class="tile" style="animation-delay:1.12s" />
+<rect x="85" y="190" width="21" height="16" rx="4" fill="#0f513b" opacity="0.95" class="tile" style="animation-delay:1.28s" />
+<rect x="113" y="58" width="21" height="16" rx="4" fill="#122b22" opacity="0.75" class="tile" style="animation-delay:0.48s" />
+<rect x="113" y="80" width="21" height="16" rx="4" fill="#122b22" opacity="0.75" class="tile" style="animation-delay:0.64s" />
+<rect x="113" y="102" width="21" height="16" rx="4" fill="#122b22" opacity="0.75" class="tile" style="animation-delay:0.80s" />
+<rect x="113" y="124" width="21" height="16" rx="4" fill="#122b22" opacity="0.75" class="tile" style="animation-delay:0.96s" />
+<rect x="113" y="146" width="21" height="16" rx="4" fill="#122b22" opacity="0.75" class="tile" style="animation-delay:1.12s" />
+<rect x="113" y="168" width="21" height="16" rx="4" fill="#122b22" opacity="0.75" class="tile" style="animation-delay:1.28s" />
+<rect x="113" y="190" width="21" height="16" rx="4" fill="#122b22" opacity="0.75" class="tile" style="animation-delay:1.44s" />
+<rect x="141" y="58" width="21" height="16" rx="4" fill="#122b22" opacity="0.75" class="tile" style="animation-delay:0.64s" />
+<rect x="141" y="80" width="21" height="16" rx="4" fill="#122b22" opacity="0.75" class="tile" style="animation-delay:0.80s" />
+<rect x="141" y="102" width="21" height="16" rx="4" fill="#122b22" opacity="0.75" class="tile" style="animation-delay:0.96s" />
+<rect x="141" y="124" width="21" height="16" rx="4" fill="#122b22" opacity="0.75" class="tile" style="animation-delay:1.12s" />
+<rect x="141" y="146" width="21" height="16" rx="4" fill="#0f513b" opacity="0.95" class="tile" style="animation-delay:1.28s" />
+<rect x="141" y="168" width="21" height="16" rx="4" fill="#122b22" opacity="0.75" class="tile" style="animation-delay:1.44s" />
+<rect x="141" y="190" width="21" height="16" rx="4" fill="#122b22" opacity="0.75" class="tile" style="animation-delay:1.60s" />
+<rect x="169" y="58" width="21" height="16" rx="4" fill="#122b22" opacity="0.75" class="tile" style="animation-delay:0.80s" />
+<rect x="169" y="80" width="21" height="16" rx="4" fill="#122b22" opacity="0.75" class="tile" style="animation-delay:0.96s" />
+<rect x="169" y="102" width="21" height="16" rx="4" fill="#122b22" opacity="0.75" class="tile" style="animation-delay:1.12s" />
+<rect x="169" y="124" width="21" height="16" rx="4" fill="#122b22" opacity="0.75" class="tile" style="animation-delay:1.28s" />
+<rect x="169" y="146" width="21" height="16" rx="4" fill="#122b22" opacity="0.75" class="tile" style="animation-delay:1.44s" />
+<rect x="169" y="168" width="21" height="16" rx="4" fill="#122b22" opacity="0.75" class="tile" style="animation-delay:1.60s" />
+<rect x="169" y="190" width="21" height="16" rx="4" fill="#122b22" opacity="0.75" class="tile" style="animation-delay:1.76s" />
+<rect x="197" y="58" width="21" height="16" rx="4" fill="#122b22" opacity="0.75" class="tile" style="animation-delay:0.96s" />
+<rect x="197" y="80" width="21" height="16" rx="4" fill="#122b22" opacity="0.75" class="tile" style="animation-delay:1.12s" />
+<rect x="197" y="102" width="21" height="16" rx="4" fill="#122b22" opacity="0.75" class="tile" style="animation-delay:1.28s" />
+<rect x="197" y="124" width="21" height="16" rx="4" fill="#122b22" opacity="0.75" class="tile" style="animation-delay:1.44s" />
+<rect x="197" y="146" width="21" height="16" rx="4" fill="#122b22" opacity="0.75" class="tile" style="animation-delay:1.60s" />
+<rect x="197" y="168" width="21" height="16" rx="4" fill="#122b22" opacity="0.75" class="tile" style="animation-delay:1.76s" />
+<rect x="197" y="190" width="21" height="16" rx="4" fill="#122b22" opacity="0.75" class="tile" style="animation-delay:1.92s" />
+<rect x="225" y="58" width="21" height="16" rx="4" fill="#122b22" opacity="0.75" class="tile" style="animation-delay:1.12s" />
+<rect x="225" y="80" width="21" height="16" rx="4" fill="#122b22" opacity="0.75" class="tile" style="animation-delay:1.28s" />
+<rect x="225" y="102" width="21" height="16" rx="4" fill="#122b22" opacity="0.75" class="tile" style="animation-delay:1.44s" />
+<rect x="225" y="124" width="21" height="16" rx="4" fill="#122b22" opacity="0.75" class="tile" style="animation-delay:1.60s" />
+<rect x="225" y="146" width="21" height="16" rx="4" fill="#122b22" opacity="0.75" class="tile" style="animation-delay:1.76s" />
+<rect x="225" y="168" width="21" height="16" rx="4" fill="#122b22" opacity="0.75" class="tile" style="animation-delay:1.92s" />
+<rect x="225" y="190" width="21" height="16" rx="4" fill="#122b22" opacity="0.75" class="tile" style="animation-delay:2.08s" />
+<rect x="253" y="58" width="21" height="16" rx="4" fill="#122b22" opacity="0.75" class="tile" style="animation-delay:1.28s" />
+<rect x="253" y="80" width="21" height="16" rx="4" fill="#122b22" opacity="0.75" class="tile" style="animation-delay:1.44s" />
+<rect x="253" y="102" width="21" height="16" rx="4" fill="#122b22" opacity="0.75" class="tile" style="animation-delay:1.60s" />
+<rect x="253" y="124" width="21" height="16" rx="4" fill="#122b22" opacity="0.75" class="tile" style="animation-delay:1.76s" />
+<rect x="253" y="146" width="21" height="16" rx="4" fill="#122b22" opacity="0.75" class="tile" style="animation-delay:1.92s" />
+<rect x="253" y="168" width="21" height="16" rx="4" fill="#122b22" opacity="0.75" class="tile" style="animation-delay:2.08s" />
+<rect x="253" y="190" width="21" height="16" rx="4" fill="#122b22" opacity="0.75" class="tile" style="animation-delay:2.24s" />
+<rect x="281" y="58" width="21" height="16" rx="4" fill="#122b22" opacity="0.75" class="tile" style="animation-delay:1.44s" />
+<rect x="281" y="80" width="21" height="16" rx="4" fill="#0f513b" opacity="0.95" class="tile" style="animation-delay:1.60s" />
+<rect x="281" y="102" width="21" height="16" rx="4" fill="#122b22" opacity="0.75" class="tile" style="animation-delay:1.76s" />
+<rect x="281" y="124" width="21" height="16" rx="4" fill="#122b22" opacity="0.75" class="tile" style="animation-delay:1.92s" />
+<rect x="281" y="146" width="21" height="16" rx="4" fill="#0f513b" opacity="0.95" class="tile" style="animation-delay:2.08s" />
+<rect x="281" y="168" width="21" height="16" rx="4" fill="#122b22" opacity="0.75" class="tile" style="animation-delay:2.24s" />
+<rect x="281" y="190" width="21" height="16" rx="4" fill="#122b22" opacity="0.75" class="tile" style="animation-delay:2.40s" />
+<rect x="309" y="58" width="21" height="16" rx="4" fill="#122b22" opacity="0.75" class="tile" style="animation-delay:1.60s" />
+<rect x="309" y="80" width="21" height="16" rx="4" fill="#122b22" opacity="0.75" class="tile" style="animation-delay:1.76s" />
+<rect x="309" y="102" width="21" height="16" rx="4" fill="#122b22" opacity="0.75" class="tile" style="animation-delay:1.92s" />
+<rect x="309" y="124" width="21" height="16" rx="4" fill="#122b22" opacity="0.75" class="tile" style="animation-delay:2.08s" />
+<rect x="309" y="146" width="21" height="16" rx="4" fill="#122b22" opacity="0.75" class="tile" style="animation-delay:2.24s" />
+<rect x="309" y="168" width="21" height="16" rx="4" fill="#122b22" opacity="0.75" class="tile" style="animation-delay:2.40s" />
+<rect x="309" y="190" width="21" height="16" rx="4" fill="#122b22" opacity="0.75" class="tile" style="animation-delay:2.56s" />
+<rect x="337" y="58" width="21" height="16" rx="4" fill="#122b22" opacity="0.75" class="tile" style="animation-delay:1.76s" />
+<rect x="337" y="80" width="21" height="16" rx="4" fill="#122b22" opacity="0.75" class="tile" style="animation-delay:1.92s" />
+<rect x="337" y="102" width="21" height="16" rx="4" fill="#0f513b" opacity="0.95" class="tile" style="animation-delay:2.08s" />
+<rect x="337" y="124" width="21" height="16" rx="4" fill="#122b22" opacity="0.75" class="tile" style="animation-delay:2.24s" />
+<rect x="337" y="146" width="21" height="16" rx="4" fill="#122b22" opacity="0.75" class="tile" style="animation-delay:2.40s" />
+<rect x="337" y="168" width="21" height="16" rx="4" fill="#122b22" opacity="0.75" class="tile" style="animation-delay:2.56s" />
+<rect x="337" y="190" width="21" height="16" rx="4" fill="#122b22" opacity="0.75" class="tile" style="animation-delay:2.72s" />
+
+    <path d="M 18 232 Q 68 214 114 230 T 208 224 T 300 228 T 370 218" fill="none" stroke="#34d399" stroke-width="2" stroke-linecap="round" class="spark" opacity="0.85" />
+    <text x="18" y="248" class="mono" font-size="11" font-weight="600" fill="#73998a">Codebase: 8.21 MB · Đồng bộ tự động</text>
+  </g>
+</svg>

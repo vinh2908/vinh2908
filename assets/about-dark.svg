@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 198" width="1200" height="198" role="img" aria-label="Giới thiệu Nguyễn Văn Vinh và NVINIO">
+  <style>
+    .sans { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, 'Noto Sans', Arial, sans-serif; }
+    .mono { font-family: 'JetBrains Mono', 'Cascadia Code', Consolas, ui-monospace, monospace; }
+    @keyframes barGlow {
+      0%, 100% { opacity: 0.45; }
+      50% { opacity: 1; }
+    }
+    .barPulse { animation: barGlow 4.2s ease-in-out infinite; }
+    
+  @media (prefers-reduced-motion: reduce) {
+    * { animation: none !important; transition: none !important; }
+    .phrase-1 { opacity: 1 !important; transform: translateY(0) !important; }
+    .phrase-2, .phrase-3, .phrase-4 { opacity: 0 !important; }
+  }
+
+  </style>
+  <rect x="2" y="2" width="1196" height="194" rx="22" fill="#0b1f18" stroke="#1d4a3a" stroke-width="1.2" />
+  <g transform="translate(16, 14)">
+      <rect x="0" y="0" width="378" height="170" rx="18" fill="#0f271e" stroke="#1d4a3a" stroke-width="1.3" />
+      <rect x="0" y="0" width="378" height="4" rx="2" fill="#34d399" opacity="0.9" class="barPulse" style="animation-delay:0s" />
+      <rect x="20" y="20" width="136" height="24" rx="12" fill="#133327" stroke="#235c47" stroke-width="1" />
+      <text x="88" y="36" text-anchor="middle" class="mono" font-size="11.5" font-weight="700" fill="#34d399">01 · ĐỊNH VỊ</text>
+      <text x="20" y="72" class="sans" font-size="18.5" font-weight="800" fill="#eef7f3">Sinh viên DTU · Builder tại Đà Nẵng</text>
+      <text x="20" y="102" class="sans" font-size="14" font-weight="500" fill="#9dc2b3">Phát triển hệ sinh thái NVINIO (nvinio.shop)</text>
+      <text x="20" y="124" class="sans" font-size="14" font-weight="500" fill="#9dc2b3">giúp shop nhỏ, quán cafe, spa và doanh nghiệp</text>
+      <text x="20" y="146" class="sans" font-size="14" font-weight="500" fill="#9dc2b3">Việt lên web nhanh, minh bạch giá và bàn giao rõ.</text>
+    </g>
+<g transform="translate(410, 14)">
+      <rect x="0" y="0" width="378" height="170" rx="18" fill="#0f271e" stroke="#1d4a3a" stroke-width="1.3" />
+      <rect x="0" y="0" width="378" height="4" rx="2" fill="#fbbf24" opacity="0.9" class="barPulse" style="animation-delay:1.4s" />
+      <rect x="20" y="20" width="136" height="24" rx="12" fill="#133327" stroke="#235c47" stroke-width="1" />
+      <text x="88" y="36" text-anchor="middle" class="mono" font-size="11.5" font-weight="700" fill="#fbbf24">02 · KIẾN TRÚC</text>
+      <text x="20" y="72" class="sans" font-size="18.5" font-weight="800" fill="#eef7f3">Full-Stack TypeScript End-to-End</text>
+      <text x="20" y="102" class="sans" font-size="14" font-weight="500" fill="#9dc2b3">Từ Next.js App Router, React Native, NestJS</text>
+      <text x="20" y="124" class="sans" font-size="14" font-weight="500" fill="#9dc2b3">tới PostgreSQL (Neon/Supabase), API bảo mật,</text>
+      <text x="20" y="146" class="sans" font-size="14" font-weight="500" fill="#9dc2b3">thanh toán VietQR tự động &amp; Telegram Webhook.</text>
+    </g>
+<g transform="translate(804, 14)">
+      <rect x="0" y="0" width="378" height="170" rx="18" fill="#0f271e" stroke="#1d4a3a" stroke-width="1.3" />
+      <rect x="0" y="0" width="378" height="4" rx="2" fill="#38bdf8" opacity="0.9" class="barPulse" style="animation-delay:2.8s" />
+      <rect x="20" y="20" width="136" height="24" rx="12" fill="#133327" stroke="#235c47" stroke-width="1" />
+      <text x="88" y="36" text-anchor="middle" class="mono" font-size="11.5" font-weight="700" fill="#38bdf8">03 · SẢN PHẨM THẬT</text>
+      <text x="20" y="72" class="sans" font-size="18.5" font-weight="800" fill="#eef7f3">Ưu tiên giá trị dùng thật &amp; tốc độ</text>
+      <text x="20" y="102" class="sans" font-size="14" font-weight="500" fill="#9dc2b3">Mọi sản phẩm công bố đều có luồng chạy thật,</text>
+      <text x="20" y="124" class="sans" font-size="14" font-weight="500" fill="#9dc2b3">kiểm thử tự động &amp; tối ưu cho màn hình</text>
+      <text x="20" y="146" class="sans" font-size="14" font-weight="500" fill="#9dc2b3">di động — không chạy theo mẫu demo rỗng.</text>
+    </g>
+</svg>
