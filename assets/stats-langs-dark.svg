@@ -44,7 +44,7 @@
       <text x="20" y="13" class="sans" font-size="13.5" font-weight="700" fill="#eef7f3">JavaScript</text>
       <rect x="176" y="4" width="212" height="10" rx="5" fill="#132e24" />
       <rect x="176" y="4" width="6" height="10" rx="5" fill="#fbbf24" class="barGrow" style="animation-delay:0.2s" />
-      <text x="524" y="13" text-anchor="end" class="mono" font-size="12" font-weight="700" fill="#9dc2b3">3% · 246.7 KB</text>
+      <text x="524" y="13" text-anchor="end" class="mono" font-size="12" font-weight="700" fill="#9dc2b3">3% · 247.2 KB</text>
     </g><g transform="translate(28, 188)">
       <circle cx="6" cy="9" r="5" fill="#38bdf8" />
       <text x="20" y="13" class="sans" font-size="13.5" font-weight="700" fill="#eef7f3">HTML</text>
