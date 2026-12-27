@@ -9,8 +9,8 @@
   "publicContributions365": 24,
   "totalContributions365": 24,
   "longestStreakDays": 4,
-  "recentPushCommits": 83,
-  "recentActiveDays": 15,
+  "recentPushCommits": 68,
+  "recentActiveDays": 14,
   "totalBytes": 8251523,
   "topLanguages": [
     {
@@ -52,7 +52,6 @@
     0,
     0,
     0,
-    0,
     1,
     0,
     1,
@@ -115,6 +114,7 @@
     0,
     0,
     1,
+    0,
     0,
     0,
     0,
@@ -125,5 +125,5 @@
     0,
     0
   ],
-  "updatedAtIct": "13:49 26/12/2026 ICT"
+  "updatedAtIct": "13:42 27/12/2026 ICT"
 }
